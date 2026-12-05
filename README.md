@@ -2,6 +2,8 @@
 
 This is a static HTML, CSS, and JavaScript website. It has no build step or npm dependencies. The work gallery is in `videos.html` and is loaded by `script.js`, so keep that file, `index.html`, `styles.css`, `script.js`, `media/`, and `videos/` together when deploying.
 
+The live production site is [https://febportfolio.vercel.app](https://febportfolio.vercel.app). It was deployed directly from this folder with the Vercel CLI. A GitHub remote is not configured yet; connect a GitHub repository in Vercel if you want automatic deployments after pushes.
+
 ## 1. Preview the site locally
 
 Open Terminal and run:
